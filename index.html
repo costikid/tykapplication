@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Costanza Casullo — Tyk DevRel Application</title>
+  <meta name="description" content="Application site for the Junior Developer Relations Advocate role at Tyk — all talks I've given at events and meetups, on one page." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="top">
+    <section class="hero">
+      <div class="hero__inner">
+        <h1 class="hero__title">My application for the role of Junior Developer Relations Advocate.</h1>
+        <p class="hero__subtitle">
+          I&rsquo;m Costanza Casullo, and this site is part of my application. I&rsquo;ve gathered every talk I&rsquo;ve delivered at events
+          and meetups onto a single page; the agenda below walks through each one, with a closer
+          look behind every cover.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#talks" data-scroll>View talks</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="talks" id="talks">
+      <div class="talks__inner">
+        <header class="talks__header">
+          <h2 class="talks__title">Talks &amp; meetups</h2>
+          <p class="talks__intro">
+            An agenda of the talks I&rsquo;ve delivered. Click a cover to open the details and a link to
+            the talk.
+          </p>
+        </header>
+
+        <ol class="talks__timeline">
+          <li class="talk talk--upcoming" data-talk-id="talk-3">
+            <div class="talk__meta">
+              <span class="chip talk__date">12 Aug 2026</span>
+              <span class="chip talk__event">JavaScript Monthly London</span>
+            </div>
+            <button class="talk__cover" type="button" aria-label="Open details for Add high-end motion" data-talk-id="talk-3">
+              <img class="talk__cover-image" src="images/js monthly talk.avif" alt="Cover for Add high-end motion" />
+              <span class="talk__cover-label">View details</span>
+            </button>
+            <div class="talk__body">
+              <h3 class="talk__title">Add high-end motion</h3>
+              <p class="talk__subtitle">Without killing your Lighthouse score.</p>
+            </div>
+          </li>
+
+          <li class="talk" data-talk-id="talk-1">
+            <div class="talk__meta">
+              <span class="chip talk__date">13 Jun 2026</span>
+              <span class="chip talk__event">Google I/O Extended London</span>
+            </div>
+            <button class="talk__cover" type="button" aria-label="Open details for Solving Small Business Owners' Problems with Apps Script and/or Cloud Run" data-talk-id="talk-1">
+              <img class="talk__cover-image" src="images/google developer talk.jpeg" alt="Cover for Solving Small Business Owners' Problems with Apps Script and/or Cloud Run" />
+              <span class="talk__cover-label">View details</span>
+            </button>
+            <div class="talk__body">
+              <h3 class="talk__title">Solving Small Business Owners' Problems with Apps Script and/or Cloud Run</h3>
+              <p class="talk__subtitle">Two implementations. Same business problem. Which one should you choose?</p>
+            </div>
+          </li>
+
+          <li class="talk" data-talk-id="talk-2">
+            <div class="talk__meta">
+              <span class="chip talk__date">28 Aug 2025</span>
+              <span class="chip talk__event">WordPress London Meetup</span>
+            </div>
+            <button class="talk__cover" type="button" aria-label="Open details for Decoupling the web" data-talk-id="talk-2">
+              <img class="talk__cover-image" src="images/Wordpress talk.png" alt="Cover for Decoupling the web" />
+              <span class="talk__cover-label">View details</span>
+            </button>
+            <div class="talk__body">
+              <h3 class="talk__title">Decoupling the web</h3>
+              <p class="talk__subtitle">The headless WordPress approach.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="site-footer__name">Costanza Casullo</span>
+        <span class="site-footer__role">Junior Developer Relations Advocate applicant · Tyk</span>
+      </div>
+      <a class="button button--link site-footer__contact" href="mailto:costanza@bromleywebworks.co.uk">costanza@bromleywebworks.co.uk</a>
+    </div>
+  </footer>
+
+  <div class="modal modal--hidden" id="talk-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog">
+      <div class="modal__content">
+        <div class="modal__meta">
+          <span class="chip modal__date" id="modal-date"></span>
+          <span class="chip modal__event" id="modal-event"></span>
+        </div>
+        <h3 class="modal__title" id="modal-title"></h3>
+        <p class="modal__subtitle" id="modal-subtitle"></p>
+        <div class="modal__description" id="modal-description"></div>
+        <div class="modal__actions">
+          <a class="button button--primary modal__link" id="modal-link" href="#" target="_blank" rel="noopener noreferrer">Go to the talk</a>
+          <button class="button button--secondary modal__close" type="button" data-modal-close>Close</button>
+        </div>
+      </div>
+      <div class="modal__cover" id="modal-cover" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
